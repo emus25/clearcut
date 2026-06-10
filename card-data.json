@@ -1,0 +1,124 @@
+{
+  "version": 2,
+  "exportedAt": "2026-06-10T16:31:15.508Z",
+  "card": {
+    "genInfo": {
+      "prefix": null,
+      "fname": "Danni ",
+      "lname": "Emery",
+      "pronouns": null,
+      "name": null,
+      "title": null,
+      "biz": "Clear Cut Components",
+      "desc": null,
+      "key": null,
+      "fp": null,
+      "tracker": null,
+      "fontLink": null,
+      "fontCss": null,
+      "street": "",
+      "city": "",
+      "state": "",
+      "postal": "",
+      "country": "",
+      "beforeTextLink": "Get your card @",
+      "linkedText": "Exposure Boost 👨‍💻",
+      "url": "https://o2o.to/i/1QdFNT",
+      "seoTitle": null,
+      "metaDescription": null,
+      "customFavi": "https://i.postimg.cc/NMKCQFpK/Untitled-design-2026-06-10T153538-507.png",
+      "shareImg": "https://i.postimg.cc/NMKCQFpK/Untitled-design-2026-06-10T153538-507.png",
+      "bookMarkImg": "https://i.postimg.cc/NMKCQFpK/Untitled-design-2026-06-10T153538-507.png",
+      "bookMarkTitle": null,
+      "metaName": null,
+      "metaContent": null,
+      "metaURL": null
+    },
+    "colors": {
+      "logoBg": {
+        "color": "#5290e2",
+        "openPalette": false
+      },
+      "mainBg": {
+        "color": "#082e5e",
+        "openPalette": false
+      },
+      "buttonBg": {
+        "color": "#5290e2",
+        "openPalette": false
+      },
+      "cardBg": {
+        "color": "#E5E7EB",
+        "openPalette": false
+      }
+    },
+    "hostedURL": null,
+    "footerCredit": true,
+    "footerCreditCustom": true,
+    "logoOrHeader": true,
+    "customFavicon": true,
+    "shareImage": true,
+    "seoOpti": true,
+    "seoOptimization": false,
+    "metaData": false,
+    "simplifyCard": false,
+    "isFeaturedOn": false,
+    "customFavi": true,
+    "bookMarkImg": null,
+    "bookMarkImage": true,
+    "bookMarkTitle": false,
+    "shareImg": null,
+    "images": {
+      "logo": null,
+      "photo": null,
+      "cover": {
+        "file": "cover.png",
+        "ext": "png",
+        "mime": "image/png"
+      },
+      "icon": null
+    },
+    "primaryActions": [
+      {
+        "name": "Office",
+        "href": "tel:",
+        "placeholder": "+1XXXXXXXXXX",
+        "value": "020 8648 3528",
+        "label": "Your Office Number"
+      },
+      {
+        "name": "Mobile",
+        "href": "tel:",
+        "placeholder": "+1XXXXXXXXXX",
+        "value": "07821 891763",
+        "label": "Your Mobile Number"
+      },
+      {
+        "name": "whatsApp",
+        "placeholder": "https://wa.me/profileID",
+        "value": "https://wa.me/+447821891763",
+        "label": "Your WhatsApp URL"
+      },
+      {
+        "name": "email",
+        "href": "mailto:",
+        "placeholder": "info@example.com",
+        "value": "danni@clearcutcomponents.co.uk",
+        "label": "Your Email Address"
+      },
+      {
+        "name": "website",
+        "placeholder": "https://example.com",
+        "value": "https://clearcutcomponents.co.uk",
+        "label": "Your Website URL"
+      }
+    ],
+    "secondaryActions": [],
+    "featured": [
+      {
+        "title": "",
+        "content": []
+      }
+    ]
+  }
+}
